@@ -36,6 +36,8 @@
 #   utils/render-fbc-mirrored.sh --authfile ~/.docker/config.json v4.20
 #   utils/render-fbc-mirrored.sh --authfile ~/.docker/config.json --write all
 #
+#  With Podman : ! podman login --authfile ~/.docker/config.json registry.redhat.io
+#
 # Exit status: 1 if any image is missing in both the mirror and the source, or
 # if opm validate fails. Images that only fail with an authentication error are
 # reported as warnings (they need --authfile), not as failures.

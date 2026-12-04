@@ -1342,7 +1342,7 @@
                     "containerImage": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:cf7ac8aabc87dd3fb9fb493b2c24ad4081e7bce8c19129c00161d15a714cb1c6",
                     "repository": "https://github.com/trustification/trusted-profile-analyzer-operator",
                     "support": "Red Hat",
-                    "createdAt": "2026-12-07T16:04:16Z",
+                    "createdAt": "2026-12-04T16:04:16Z",
                     "features.operators.openshift.io/cnf": "false",
                     "features.operators.openshift.io/cni": "false",
                     "features.operators.openshift.io/csi": "false",

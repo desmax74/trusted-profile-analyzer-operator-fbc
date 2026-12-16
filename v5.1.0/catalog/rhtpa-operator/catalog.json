@@ -122,10 +122,22 @@
     "relatedImages": [
         {
             "name": "",
-            "image": "registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:9f8f18b8ddde79bcfeae98a06b27577372e31548594372b0e4ece415a5ae16a3"
+            "image": "registry.redhat.io/rhtpa/rhtpa-operator-bundle@sha256:eb74f4952fc45215ddcdb5a2828b83a68a83e7931bda3dd51d21651fa46e68a0"
+        },
+        {
+            "name": "",
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:e942d40193bda7043b8c7726ac1dd069e71c936080dbfbf86154b6cc7527d404"
         },
         {
             "name": "manager",
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:e942d40193bda7043b8c7726ac1dd069e71c936080dbfbf86154b6cc7527d404"
+        },
+        {
+            "name": "rds_auth_token",
+            "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:e942d40193bda7043b8c7726ac1dd069e71c936080dbfbf86154b6cc7527d404"
+        },
+        {
+            "name": "tls_configurator",
             "image": "registry.redhat.io/rhtpa/rhtpa-rhel10-operator@sha256:e942d40193bda7043b8c7726ac1dd069e71c936080dbfbf86154b6cc7527d404"
         }
     ]

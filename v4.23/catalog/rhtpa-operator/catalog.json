@@ -32,8 +32,12 @@
             "replaces": "rhtpa-operator.v3.1.1"
         },
         {
-            "name": "rhtpa-operator.v3.2.0",
+            "name": "rhtpa-operator.v3.1.3",
             "replaces": "rhtpa-operator.v3.1.2"
+        },
+        {
+            "name": "rhtpa-operator.v3.2.0",
+            "replaces": "rhtpa-operator.v3.1.3"
         }
     ]
 }
